@@ -1,0 +1,6 @@
+{
+  "name": "KIMI — GRIDO1 Racing Systems",
+  "description": "One-page driver site for Kimi Antonelli, driver_012 of GRIDO1 Racing Systems, featuring a WebGL helmet reveal, animated circuit telemetry lap, career timeline, paddock report, and footer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
